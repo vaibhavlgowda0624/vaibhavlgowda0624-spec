@@ -84,11 +84,14 @@ Hands-on security learning using Linux, networking and security tools.
 
 ## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaibhavlgowda0624-spec&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavlgowda0624-spec&layout=compact&theme=tokyonight)
+## 📊 GitHub Analytics
 
-![GitHub Streak](https://streak-stats.demolab.com?user=vaibhavlgowda0624-spec&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaibhavlgowda0624&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavlgowda0624&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=vaibhavlgowda0624&theme=tokyonight)
 
 ---
 
