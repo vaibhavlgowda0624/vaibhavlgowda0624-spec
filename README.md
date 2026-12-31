@@ -39,26 +39,37 @@ Hands-on security learning using Linux, networking and security tools.
 
 ## 🛠️ Tech Stack
 
-### Languages
+## 🛠️ Tech Stack
 
+### 💻 Programming Languages
+
+<p>
 <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+</p>
 
-### Cybersecurity Tools
+### 🛡️ Cybersecurity Tools
 
-<img src="https://skillicons.dev/icons?i=kali,linux" />
+<p>
+<img src="https://skillicons.dev/icons?i=linux,kali" />
+</p>
 
+<p>
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logoColor=white" />
+</p>
 
-### Development Tools
+### ⚙️ Development Tools
 
+<p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
-### Databases
+### 🗄️ Databases
 
+<p>
 <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
+</p>
 
----
 
 ## 🎯 Areas of Interest
 
