@@ -82,10 +82,15 @@ Hands-on security learning using Linux, networking and security tools.
 
 ---
 
-## 📊 GitHub Analytics
-
 
 ## 📊 GitHub Analytics
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=vaibhavlgowda0624&theme=tokyonight" width="75%" />
+
+</div>
+
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaibhavlgowda0624&show_icons=true&theme=tokyonight)
 
