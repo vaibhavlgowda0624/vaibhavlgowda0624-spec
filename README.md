@@ -1,52 +1,109 @@
+
+<div align="center">
+
 # 👋 Hi, I'm Vaibhav L Gowda
 
-### 🛡️ Aspiring Cybersecurity Analyst | SOC Analyst Enthusiast
+### Cybersecurity Enthusiast | MCA Student
 
-I'm currently pursuing my **Master of Computer Applications (MCA) in Cyber Security at PES University**.
+Cybersecurity • SOC Analysis • Network Security • Ethical Hacking
 
-I'm passionate about cybersecurity, security operations, network security, threat detection, and incident response.
+<img src="https://img.shields.io/badge/OPEN_TO-CYBERSECURITY_INTERNSHIPS-brightgreen?style=for-the-badge" />
 
-My goal is to build practical skills and start my career as a **SOC Analyst / Cybersecurity Analyst**.
+</div>
 
 ---
 
-### 🔐 Technical Skills
+## 💡 About Me
 
-- **Programming:** Python, SQL (learning)
-- **Operating Systems:** Windows, Linux, Kali Linux
-- **Networking:** TCP/IP, DNS, HTTP/HTTPS, Network Fundamentals
-- **Security Tools:** Nmap, Wireshark
-- **Cybersecurity:** Vulnerability Assessment, Log Analysis, Threat Detection, Incident Response
-- **Currently Learning:** SIEM, Splunk, SOC Operations, MITRE ATT&CK
+- 🎓 MCA Cyber Security Student at PES University
+- 🛡️ Interested in Cybersecurity and SOC Operations
+- 🔍 Learning Network Security and Threat Intelligence
+- 🐧 Hands-on experience with Linux and Kali Linux
+- 💻 Practicing Python, Wireshark and Nmap
+- 🎯 Aspiring SOC Analyst / Cybersecurity Analyst
 
-### 🚀 Featured Projects
+---
 
-| Project | Description |
-|---|---|
-| SOC Log Analyzer | Detect suspicious login activity from system logs |
-| Network Traffic Analyzer | Analyze network traffic and identify suspicious connections |
-| Vulnerability Assessment Lab | Scan and document vulnerabilities in an authorized lab |
-| Password Security Checker | Evaluate password strength and security |
-| Phishing Email Analyzer | Identify suspicious email characteristics |
+## 🚀 Featured Projects
 
-### 📚 Currently Learning
+### 🤖 Unisphere AI
+MCA project focused on AI-based application development.
 
-- Security Operations Center (SOC)
-- SIEM – Splunk
-- Linux Security
-- Network Traffic Analysis
-- Incident Response
+### 🔍 Network Traffic Analysis
+Learning packet analysis and network monitoring using Wireshark.
+
+### 🛡️ Cybersecurity Practice
+Hands-on security learning using Linux, networking and security tools.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+
+### Cybersecurity Tools
+
+<img src="https://skillicons.dev/icons?i=kali,linux" />
+
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logoColor=white" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
+
+---
+
+## 🎯 Areas of Interest
+
+- Cybersecurity
+- SOC Operations
+- Network Security
 - Threat Intelligence
-
-### 🎯 Career Objective
-
-Seeking an opportunity as a **SOC Analyst Intern / Cybersecurity Intern** where I can apply my knowledge, investigate security incidents, and grow as a cybersecurity professional.
-
-### 📫 Connect With Me
-
-- LinkedIn: 
-- GitHub: [My GitHub Profile](https://github.com/vaibhavlgowda0624-spec)
+- Ethical Hacking
+- Vulnerability Assessment
+- Digital Forensics
 
 ---
 
-*Learning every day. Building practical skills. Defending the digital world. 🛡️*
+## 📚 Currently Learning
+
+- SIEM Fundamentals
+- SOC Analysis
+- Threat Hunting
+- Incident Response
+- Vulnerability Assessment
+
+---
+
+## 📊 GitHub Analytics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vaibhavlgowda0624-spec&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavlgowda0624-spec&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=vaibhavlgowda0624-spec&theme=tokyonight)
+
+---
+
+## 🌐 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/vaibhavlgowda0624-spec)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+---
+
+<div align="center">
+
+### Learn • Build • Secure • Improve
+
+⭐ Thanks for visiting my profile!
+
+</div>
